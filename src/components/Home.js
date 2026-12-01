@@ -5,9 +5,9 @@ import Resume from '../assets/Fatima_Khan_Resume.pdf';
 
 const Home = () => {
   return (
-    <section id="homepage" className="row vh-100">
+    <section id="homepage" className="row">
 
-      <div className="col-11 col-sm-6 col-md-7 col-lg-6 col-xl-6 order-2 order-sm-1 d-flex flex-column justify-content-center ps-sm-5 align-items-center text-center text-sm-start align-items-sm-start">
+      <div className="col-12 col-sm-6 col-md-7 col-lg-6 col-xl-6 order-2 order-sm-1 d-flex flex-column justify-content-center ps-sm-5 align-items-center text-center text-sm-start align-items-sm-start">
         <h1 className="display-1">HELLO, I'M<br />FATIMA KHAN</h1>
         <h2 className="mt-sm-2 mt-lg-3 display-6">Software Engineer</h2>
         <div className="d-flex">
@@ -16,7 +16,7 @@ const Home = () => {
         </div>
       </div>
 
-      <div id="imagewrapper" className="col-11 col-sm-6 col-md-5 col-lg-6 col-xl-5 order-1 order-sm-2 d-flex justify-content-center align-items-end align-items-sm-center justify-content-md-start justify-content-sm-center justify-content-lg-center">
+      <div id="imagewrapper" className="col-12 col-sm-6 col-md-5 col-lg-6 col-xl-5 order-1 order-sm-2 d-flex justify-content-center align-items-end align-items-sm-center justify-content-md-start justify-content-sm-center justify-content-lg-center">
         <img className="planet mw-100 px-lg-3" src="https://ucarecdn.com/9de76d9e-7029-4465-a820-a910fdf26065/-/preview/-/quality/smart/-/format/auto/" alt="planet" />
         <img className="rocketship" src={Rocket} alt="rocketship" />
       </div>

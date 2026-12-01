@@ -1,10 +1,10 @@
 import './About.scss'
-import Profile from '../assets/images/profile.png'
+import Portrait from '../assets/images/portrait.jpg'
 
 const About = () => {
   return (
-    <section id="about" className="row min-vh-100">
-      <div className="col-11 col-sm-6 col-md-7 col-lg-6 col-xl-6 order-2 order-sm-1 mb-auto mb-sm-0 d-flex flex-column justify-content-center ps-sm-5 align-items-center text-center text-sm-start align-items-sm-start">
+    <section id="about" className="row min-vh-100 align-items-center justify-content-center">
+      <div className="col-12 col-sm-6 col-md-7 col-lg-6 col-xl-6 order-2 order-sm-1 mb-auto mb-sm-0 d-flex flex-column justify-content-center ps-sm-5 align-items-center text-center text-sm-start align-items-sm-start">
         <h1 className="display-3">ABOUT ME</h1>
         <p className="fs-4">
           I'm a software engineer based in Berlin, currently working full-stack
@@ -30,15 +30,10 @@ const About = () => {
         </p>
       </div>
 
-      <div
-        id="imgwrapper"
-        className="col-11 col-sm-6 col-md-5 col-lg-6 col-xl-5 order-1 order-sm-2 d-flex justify-content-center align-items-end align-items-sm-center justify-content-md-start justify-content-sm-center justify-content-lg-center"
-      >
-        <img
-          className="d-flex"
-          src={Profile}
-          alt="profile"
-        />
+      <div className="col-12 col-sm-6 col-md-5 col-xl-5 order-1 order-sm-2 d-flex justify-content-center align-items-center py-5">
+        <div className="portrait-frame">
+          <img src={Portrait} alt="Fatima Khan" />
+        </div>
       </div>
     </section>
   )

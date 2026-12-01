@@ -45,17 +45,6 @@ const projects = [
     stack: ['SQL', 'dbt', 'pandas'],
     links: [{ label: 'View on Github', href: 'https://github.com/fatimakay/snowzilla_dbt_project' }],
   },
-  {
-    title: 'Delivery Process Analysis',
-    image:
-      'https://img.freepik.com/premium-photo/muesli-with-berries-milk-tablehealthy-granola-yogurt-with-berries-breakfast-clos_912214-9589.jpg?w=996',
-    description:
-      'A data exploration and predictive analysis project on muesli distribution order data.',
-    stack: ['Python', 'pandas', 'Predictive Analysis'],
-    links: [
-      { label: 'View on Github', href: 'https://github.com/fatimakay/delivery-process-analysis' },
-    ],
-  },
 ]
 
 const Links = ({ links }) =>
@@ -76,11 +65,11 @@ const Stack = ({ items }) => (
 const Projects = () => {
   return (
     <section id="projects" className="row">
-      <div className="col-11 mt-5 d-flex flex-column justify-content-end ps-sm-5 align-items-center text-center text-sm-start align-items-sm-center">
+      <div className="col-12 mt-5 d-flex flex-column justify-content-end ps-sm-5 align-items-center text-center text-sm-start align-items-sm-center">
         <h1 className="display-3">SELECTED WORK</h1>
       </div>
 
-      <div className="col-11 d-flex flex-column">
+      <div className="col-12 d-flex flex-column">
         {/* === FEATURED === */}
         <div className="card featured-card mb-4">
           <div className="row g-0">
@@ -106,7 +95,7 @@ const Projects = () => {
         </div>
 
         {/* === OTHER PROJECTS === */}
-        <div className="row row-cols-1 row-cols-md-2 g-4">
+        <div className="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
           {projects.map(({ title, image, tagline, status, description, stack, links }) => (
             <div key={title} className="col d-flex align-items-stretch">
               <div className="card">

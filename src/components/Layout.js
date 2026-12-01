@@ -1,5 +1,5 @@
 import './Layout.scss';
-import Sidebar from './Sidebar';
+import Navbar from './Navbar';
 import Home from './Home';
 import About from './About';
 import Experience from './Experience';
@@ -8,20 +8,16 @@ import Contact from './Contact';
 
 const Layout = () => {
   return (
-    <div className="app container-fluid">
-      <div className="row">
-        <div className="col-1 px-0">
-          <Sidebar />
-        </div>
-        <div className="col-11">
-          <Home />
-          <About />
-          <Experience />
-          <Projects />
-          <Contact />
-        </div>
-      </div>
-    </div>
+    <>
+      <Navbar />
+      <main className="app container-fluid">
+        <Home />
+        <About />
+        <Experience />
+        <Projects />
+        <Contact />
+      </main>
+    </>
   );
 };
 
