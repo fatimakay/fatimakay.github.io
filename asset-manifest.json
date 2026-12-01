@@ -1,12 +1,12 @@
 {
   "files": {
-    "main.css": "/static/css/main.36b4be5c.css",
-    "main.js": "/static/js/main.7dad25a3.js",
-    "static/media/profile.png": "/static/media/profile.1e701508f9f5f04786d8.png",
+    "main.css": "/static/css/main.10b287a1.css",
+    "main.js": "/static/js/main.e72d4f73.js",
     "static/media/matplot.png": "/static/media/matplot.f3fc2f9556005ed2cfa2.png",
     "static/media/sky1.jpg": "/static/media/sky1.a6cc71a59289ddfe4059.jpg",
     "static/media/Fatima_Khan_Resume.pdf": "/static/media/Fatima_Khan_Resume.e633763553eb36fde028.pdf",
     "static/media/Raleway-Regular.ttf": "/static/media/Raleway-Regular.c268e80ba67c4a294054.ttf",
+    "static/media/portrait.jpg": "/static/media/portrait.5f4d1f53d0513f3b8e9d.jpg",
     "static/media/Oswald-VariableFont_wght.ttf": "/static/media/Oswald-VariableFont_wght.46d7853f0185f6bf0c93.ttf",
     "static/media/sql.png": "/static/media/sql.eb0ce03f3cffd51b5998.png",
     "static/media/oeb.png": "/static/media/oeb.fd52cfab08c7915baaf6.png",
@@ -30,11 +30,11 @@
     "static/media/angular.svg": "/static/media/angular.1db63aacc3ee9d0a610302ec72ed0c7a.svg",
     "index.html": "/index.html",
     "static/media/django.svg": "/static/media/django.c219adfb9de7aacb0efae2dd4adf211a.svg",
-    "main.36b4be5c.css.map": "/static/css/main.36b4be5c.css.map",
-    "main.7dad25a3.js.map": "/static/js/main.7dad25a3.js.map"
+    "main.10b287a1.css.map": "/static/css/main.10b287a1.css.map",
+    "main.e72d4f73.js.map": "/static/js/main.e72d4f73.js.map"
   },
   "entrypoints": [
-    "static/css/main.36b4be5c.css",
-    "static/js/main.7dad25a3.js"
+    "static/css/main.10b287a1.css",
+    "static/js/main.e72d4f73.js"
   ]
 }
